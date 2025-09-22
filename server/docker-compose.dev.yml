@@ -1,0 +1,18 @@
+version: '3'
+
+services:
+  contentservice:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+  
+  identityservice:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+
+  reviewservice:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+  
+  apigateway:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
